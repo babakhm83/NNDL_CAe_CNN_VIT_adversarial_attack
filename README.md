@@ -1,4 +1,4 @@
-# Adversarial Robustness of CNNs and Vision Transformers
+# Adversarial Robustness of ResNet and ViT
 
 A comparative empirical study of adversarial robustness in convolutional networks (ResNet18) and Vision Transformers (ViT-B/16), covering attack implementation, adversarial training as a defense, and Grad-CAM-based interpretation of how attacks and defenses affect model attention.
 
